@@ -1,0 +1,398 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2299.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;NBA Season Predictions 2025-2026&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Poppins', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #111827; /* bg-gray-900 */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>::placeholder {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #6b7280;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.champion-btn.active {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: scale(1.05);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 0 0 3px #facc15; /* yellow-400 */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.champion-btn:disabled {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>opacity: 0.5;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: not-allowed;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.spinner {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 2px solid rgba(255, 255, 255, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-top-color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: spin 1s ease-in-out infinite;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes spin {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>to { transform: rotate(360deg); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card-text-shadow {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body class="text-gray-200"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container mx-auto p-4 sm:p-6 lg:p-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;header class="text-center mb-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-wider"&gt;NBA Season Predictions&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="text-lg sm:text-xl text-gray-400 mt-2 tracking-wide"&gt;2025-2026 Season&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;main class="max-w-4xl mx-auto bg-neutral-900 rounded-2xl shadow-lg p-6 sm:p-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;form id="prediction-form"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Conference Champions --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;label for="east-champion" class="block text-sm font-medium text-gray-300 mb-1"&gt;East Champs&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;select id="east-champion" class="w-full px-4 py-2 bg-neutral-800 border border-neutral-700 rounded-lg text-white focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition"&gt;&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;label for="west-champion" class="block text-sm font-medium text-gray-300 mb-1"&gt;West Champs&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;select id="west-champion" class="w-full px-4 py-2 bg-neutral-800 border border-neutral-700 rounded-lg text-white focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition"&gt;&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- NBA Champion Selector --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div id="nba-champion-container" class="md:col-span-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;label class="block text-center text-sm font-medium text-gray-300 mb-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                             </span>&lt;span class="bg-gradient-to-r from-yellow-300 to-amber-500 text-transparent bg-clip-text font-bold text-base"&gt;NBA Champions&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div id="nba-champion-selector" class="flex justify-center gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;button type="button" id="champ-btn-1" disabled class="champion-btn w-1/2 h-12 bg-neutral-800 border border-neutral-700 text-gray-500 font-bold py-2 px-4 rounded-lg transition-all duration-200 flex items-center justify-center gap-3"&gt;Select East Champ&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;button type="button" id="champ-btn-2" disabled class="champion-btn w-1/2 h-12 bg-neutral-800 border border-neutral-700 text-gray-500 font-bold py-2 px-4 rounded-lg transition-all duration-200 flex items-center justify-center gap-3"&gt;Select West Champ&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Individual Awards --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="md:col-span-2 border-t border-neutral-700 pt-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-lg font-semibold text-center text-white mb-4 tracking-wider"&gt;Individual Awards&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="sm:col-span-2 flex gap-2" data-award="mvp"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;input type="text" placeholder="MVP" class="w-1/2 px-3 py-2 bg-neutral-800 border border-neutral-700 rounded-lg text-white focus:ring-2 focus:ring-indigo-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;select class="w-1/2 px-3 py-2 bg-neutral-800 border border-neutral-700 rounded-lg text-white focus:ring-2 focus:ring-indigo-500"&gt;&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="flex gap-2" data-award="roty"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;input type="text" placeholder="Rookie of the Year" class="w-1/2 px-3 py-2 bg-neutral-800 border border-neutral-700 rounded-lg text-white focus:ring-2 focus:ring-indigo-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;select class="w-1/2 px-3 py-2 bg-neutral-800 border border-neutral-700 rounded-lg text-white focus:ring-2 focus:ring-indigo-500"&gt;&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="flex gap-2" data-award="dpoy"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;input type="text" placeholder="Defensive Player of the Year" class="w-1/2 px-3 py-2 bg-neutral-800 border border-neutral-700 rounded-lg text-white focus:ring-2 focus:ring-indigo-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;select class="w-1/2 px-3 py-2 bg-neutral-800 border border-neutral-700 rounded-lg text-white focus:ring-2 focus:ring-indigo-500"&gt;&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="flex gap-2" data-award="smoy"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;input type="text" placeholder="Sixth Man of the Year" class="w-1/2 px-3 py-2 bg-neutral-800 border border-neutral-700 rounded-lg text-white focus:ring-2 focus:ring-indigo-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;select class="w-1/2 px-3 py-2 bg-neutral-800 border border-neutral-700 rounded-lg text-white focus:ring-2 focus:ring-indigo-500"&gt;&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="flex gap-2" data-award="mip"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;input type="text" placeholder="Most Improved Player" class="w-1/2 px-3 py-2 bg-neutral-800 border border-neutral-700 rounded-lg text-white focus:ring-2 focus:ring-indigo-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;select class="w-1/2 px-3 py-2 bg-neutral-800 border border-neutral-700 rounded-lg text-white focus:ring-2 focus:ring-indigo-500"&gt;&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="flex gap-2" data-award="first-time-as"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;input type="text" placeholder="First Time All-Star" class="w-1/2 px-3 py-2 bg-neutral-800 border border-neutral-700 rounded-lg text-white focus:ring-2 focus:ring-indigo-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;select class="w-1/2 px-3 py-2 bg-neutral-800 border border-neutral-700 rounded-lg text-white focus:ring-2 focus:ring-indigo-500"&gt;&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="flex gap-2" data-award="breakout"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;input type="text" placeholder="Breakout Player" class="w-1/2 px-3 py-2 bg-neutral-800 border border-neutral-700 rounded-lg text-white focus:ring-2 focus:ring-indigo-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;select class="w-1/2 px-3 py-2 bg-neutral-800 border border-neutral-700 rounded-lg text-white focus:ring-2 focus:ring-indigo-500"&gt;&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="mt-8 text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button id="generate-btn" type="button" class="w-full sm:w-auto bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-8 rounded-lg shadow-md hover:shadow-lg transition-transform transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-indigo-300 flex items-center justify-center mx-auto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Generate Prediction Image</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/form&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Prediction Image Display --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="prediction-output" class="hidden mt-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>&lt;h2 class="text-2xl font-bold text-center mb-4 text-white tracking-wider"&gt;Your Predictions&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="prediction-card" class="bg-neutral-900 text-white p-8 rounded-2xl relative overflow-hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="absolute -top-16 -right-16 w-48 h-48 bg-indigo-500 rounded-full opacity-20 filter blur-2xl"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="absolute -bottom-20 -left-20 w-56 h-56 bg-fuchsia-500 rounded-full opacity-20 filter blur-2xl"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-center mb-6 relative z-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h3 class="text-3xl font-extrabold text-white tracking-wider card-text-shadow"&gt;2025-26 NBA Predictions&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="grid grid-cols-1 sm:grid-cols-2 gap-3 relative z-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div id="card-east" class="p-4 rounded-lg flex items-center space-x-3 border-2 border-neutral-700"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;img id="logo-east" src="" alt="East Logo" class="w-10 h-10 object-contain flex-shrink-0" onerror="this.style.display='none'"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;p class="text-sm font-semibold tracking-wider card-text-shadow"&gt;East Champs&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;p id="output-east" class="text-lg font-bold card-text-shadow"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div id="card-west" class="p-4 rounded-lg flex items-center space-x-3 border-2 border-neutral-700"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;img id="logo-west" src="" alt="West Logo" class="w-10 h-10 object-contain flex-shrink-0" onerror="this.style.display='none'"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;p class="text-sm font-semibold tracking-wider card-text-shadow"&gt;West Champs&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;p id="output-west" class="text-lg font-bold card-text-shadow"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="sm:col-span-2 p-1 bg-gradient-to-br from-yellow-300 via-yellow-500 to-amber-600 rounded-lg"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div id="card-nba" class="p-4 rounded-md text-center flex items-center justify-center space-x-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                 </span>&lt;img id="logo-nba" src="" alt="NBA Logo" class="w-12 h-12 object-contain flex-shrink-0" onerror="this.style.display='none'"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                 </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                     </span>&lt;p class="text-sm font-semibold tracking-wider card-text-shadow"&gt;NBA Champions&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                     </span>&lt;p id="output-nba" class="text-2xl font-extrabold card-text-shadow"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                 </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;!-- Individual Awards Output --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div id="card-mvp" class="sm:col-span-2 p-3 rounded-lg flex items-center space-x-3 border-2 border-neutral-700"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;img id="logo-mvp" src="" alt="MVP Team" class="w-8 h-8 object-contain flex-shrink-0" onerror="this.style.display='none'"&gt;&lt;p class="text-xs text-gray-200 font-semibold tracking-wider mr-auto card-text-shadow"&gt;MVP&lt;/p&gt;&lt;p id="output-mvp" class="text-base font-bold card-text-shadow"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div id="card-roty" class="p-3 rounded-lg flex items-center space-x-3 border-2 border-neutral-700"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;img id="logo-roty" src="" alt="ROTY Team" class="w-8 h-8 object-contain flex-shrink-0" onerror="this.style.display='none'"&gt;&lt;p class="text-xs text-gray-200 font-semibold tracking-wider mr-auto card-text-shadow"&gt;Rookie of the Year&lt;/p&gt;&lt;p id="output-roty" class="text-base font-bold card-text-shadow"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div id="card-dpoy" class="p-3 rounded-lg flex items-center space-x-3 border-2 border-neutral-700"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;img id="logo-dpoy" src="" alt="DPOY Team" class="w-8 h-8 object-contain flex-shrink-0" onerror="this.style.display='none'"&gt;&lt;p class="text-xs text-gray-200 font-semibold tracking-wider mr-auto card-text-shadow"&gt;Defensive Player of the Year&lt;/p&gt;&lt;p id="output-dpoy" class="text-base font-bold card-text-shadow"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div id="card-smoy" class="p-3 rounded-lg flex items-center space-x-3 border-2 border-neutral-700"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;img id="logo-smoy" src="" alt="SMOY Team" class="w-8 h-8 object-contain flex-shrink-0" onerror="this.style.display='none'"&gt;&lt;p class="text-xs text-gray-200 font-semibold tracking-wider mr-auto card-text-shadow"&gt;Sixth Man of the Year&lt;/p&gt;&lt;p id="output-smoy" class="text-base font-bold card-text-shadow"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div id="card-mip" class="p-3 rounded-lg flex items-center space-x-3 border-2 border-neutral-700"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;img id="logo-mip" src="" alt="MIP Team" class="w-8 h-8 object-contain flex-shrink-0" onerror="this.style.display='none'"&gt;&lt;p class="text-xs text-gray-200 font-semibold tracking-wider mr-auto card-text-shadow"&gt;Most Improved Player&lt;/p&gt;&lt;p id="output-mip" class="text-base font-bold card-text-shadow"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div id="card-first-time-as" class="p-3 rounded-lg flex items-center space-x-3 border-2 border-neutral-700"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;img id="logo-first-time-as" src="" alt="All-Star Team" class="w-8 h-8 object-contain flex-shrink-0" onerror="this.style.display='none'"&gt;&lt;p class="text-xs text-gray-200 font-semibold tracking-wider mr-auto card-text-shadow"&gt;First Time All-Star&lt;/p&gt;&lt;p id="output-first-time-as" class="text-base font-bold card-text-shadow"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div id="card-breakout" class="p-3 rounded-lg flex items-center space-x-3 border-2 border-neutral-700"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;img id="logo-breakout" src="" alt="Breakout Team" class="w-8 h-8 object-contain flex-shrink-0" onerror="this.style.display='none'"&gt;&lt;p class="text-xs text-gray-200 font-semibold tracking-wider mr-auto card-text-shadow"&gt;Breakout Player&lt;/p&gt;&lt;p id="output-breakout" class="text-base font-bold card-text-shadow"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="mt-8 text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button id="download-btn" class="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-lg shadow-md hover:shadow-lg transition-transform transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-green-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Download Image</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                     </span>&lt;button id="start-over-btn" class="w-full sm:w-auto mt-4 sm:mt-0 sm:ml-4 bg-gray-600 hover:bg-gray-700 text-white font-bold py-3 px-8 rounded-lg shadow-md hover:shadow-lg transition-transform transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-gray-300"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Start Over</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/main&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;footer class="text-center mt-12 text-gray-500 text-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;Created with Gemini.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- DATA ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const teams = { "Eastern": { "Atlantic": ["Boston Celtics", "Brooklyn Nets", "New York Knicks", "Philadelphia 76ers", "Toronto Raptors"], "Central": ["Chicago Bulls", "Cleveland Cavaliers", "Detroit Pistons", "Indiana Pacers", "Milwaukee Bucks"], "Southeast": ["Atlanta Hawks", "Charlotte Hornets", "Miami Heat", "Orlando Magic", "Washington Wizards"] }, "Western": { "Northwest": ["Denver Nuggets", "Minnesota Timberwolves", "Oklahoma City Thunder", "Portland Trail Blazers", "Utah Jazz"], "Pacific": ["Golden State Warriors", "Los Angeles Clippers", "Los Angeles Lakers", "Phoenix Suns", "Sacramento Kings"], "Southwest": ["Dallas Mavericks", "Houston Rockets", "Memphis Grizzlies", "New Orleans Pelicans", "San Antonio Spurs"] } };</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const teamLogos = { 'Atlanta Hawks': 'atl', 'Boston Celtics': 'bos', 'Brooklyn Nets': 'bkn', 'Charlotte Hornets': 'cha', 'Chicago Bulls': 'chi', 'Cleveland Cavaliers': 'cle', 'Dallas Mavericks': 'dal', 'Denver Nuggets': 'den', 'Detroit Pistons': 'det', 'Golden State Warriors': 'gs', 'Houston Rockets': 'hou', 'Indiana Pacers': 'ind', 'Los Angeles Clippers': 'lac', 'Los Angeles Lakers': 'lal', 'Memphis Grizzlies': 'mem', 'Miami Heat': 'mia', 'Milwaukee Bucks': 'mil', 'Minnesota Timberwolves': 'min', 'New Orleans Pelicans': 'no', 'New York Knicks': 'ny', 'Oklahoma City Thunder': 'okc', 'Orlando Magic': 'orl', 'Philadelphia 76ers': 'phi', 'Phoenix Suns': 'phx', 'Portland Trail Blazers': 'por', 'Sacramento Kings': 'sac', 'San Antonio Spurs': 'sa', 'Toronto Raptors': 'tor', 'Utah Jazz': 'utah', 'Washington Wizards': 'wsh' };</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const teamColors = {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>'Atlanta Hawks': ['#E03A3E', '#C1D32F'], 'Boston Celtics': ['#007A33', '#BA9653'], 'Brooklyn Nets': ['#000000', '#FFFFFF'], 'Charlotte Hornets': ['#1D1160', '#00788C'], 'Chicago Bulls': ['#CE1141', '#000000'], 'Cleveland Cavaliers': ['#860038', '#041E42'], 'Dallas Mavericks': ['#00538C', '#002B5e'], 'Denver Nuggets': ['#0E2240', '#FEC524'], 'Detroit Pistons': ['#C8102E', '#006BB6'], 'Golden State Warriors': ['#006BB6', '#FDB927'], 'Houston Rockets': ['#CE1141', '#000000'], 'Indiana Pacers': ['#002D62', '#FDBB30'], 'Los Angeles Clippers': ['#C8102E', '#1D428A'], 'Los Angeles Lakers': ['#552583', '#FDB927'], 'Memphis Grizzlies': ['#5D76A9', '#12173F'], 'Miami Heat': ['#98002E', '#F9A01B'], 'Milwaukee Bucks': ['#00471B', '#EEE1C6'], 'Minnesota Timberwolves': ['#0C2340', '#236192'], 'New Orleans Pelicans': ['#0C2340', ' #C8102E'], 'New York Knicks': ['#006BB6', '#F58426'], 'Oklahoma City Thunder': ['#007AC1', '#EF3B24'], 'Orlando Magic': ['#0077C0', '#000000'], 'Philadelphia 76ers': ['#006BB6', '#ED174C'], 'Phoenix Suns': ['#1D1160', '#E56020'], 'Portland Trail Blazers': ['#E03A3E', '#000000'], 'Sacramento Kings': ['#5A2D81', '#63727A'], 'San Antonio Spurs': ['#C4CED3', '#000000'], 'Toronto Raptors': ['#CE1141', '#000000'], 'Utah Jazz': ['#002B5C', '#00471B'], 'Washington Wizards': ['#002B5C', '#E31837']</p>
+<p class="p1"><span class="Apple-converted-space">        </span>};</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let selectedNbaChampion = '';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- DOM ELEMENTS ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const eastChampionSelect = document.getElementById('east-champion');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const westChampionSelect = document.getElementById('west-champion');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const champBtn1 = document.getElementById('champ-btn-1');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const champBtn2 = document.getElementById('champ-btn-2');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const generateBtn = document.getElementById('generate-btn');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const downloadBtn = document.getElementById('download-btn');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const startOverBtn = document.getElementById('start-over-btn');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const predictionForm = document.getElementById('prediction-form');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const predictionOutput = document.getElementById('prediction-output');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const awardContainers = document.querySelectorAll('div[data-award]');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- FUNCTIONS ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function populateSelect(selectElement, teamList, placeholder) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>selectElement.innerHTML = `&lt;option value="" disabled selected&gt;${placeholder}&lt;/option&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>teamList.forEach(team =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const option = document.createElement('option');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>option.value = team;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>option.textContent = team;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>selectElement.appendChild(option);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function getLogoUrl(teamName) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!teamName) return '';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const teamAbbr = teamLogos[teamName];</p>
+<p class="p1"><span class="Apple-converted-space">            </span>return teamAbbr ? `https://a.espncdn.com/i/teamlogos/nba/500/${teamAbbr}.png` : '';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function showMessage(text, isError = false) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const messageBox = document.createElement('div');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>messageBox.textContent = text;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>messageBox.style.cssText = `position:fixed; top:20px; left:50%; transform:translateX(-50%); background-color: ${isError ? '#ef4444' : '#4f46e5'}; color: white; padding: 1rem; border-radius: 0.5rem; z-index: 100; box-shadow: 0 4px 6px rgba(0,0,0,0.1);`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.body.appendChild(messageBox);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; messageBox.remove(), 3000);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function updateChampionSelector() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const eastChamp = eastChampionSelect.value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const westChamp = westChampionSelect.value;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (selectedNbaChampion &amp;&amp; selectedNbaChampion !== eastChamp &amp;&amp; selectedNbaChampion !== westChamp) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>selectedNbaChampion = '';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>champBtn1.classList.remove('active');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>champBtn2.classList.remove('active');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>updateButton(champBtn1, eastChamp, 'Select East Champ');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>updateButton(champBtn2, westChamp, 'Select West Champ');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function updateButton(btn, teamName, placeholder) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (teamName) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>btn.innerHTML = `&lt;img src="${getLogoUrl(teamName)}" alt="${teamName}" class="w-8 h-8 object-contain"&gt;&lt;span&gt;${teamName}&lt;/span&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>btn.dataset.team = teamName;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>btn.disabled = false;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>btn.classList.remove('text-gray-500');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>btn.innerHTML = `&lt;span&gt;${placeholder}&lt;/span&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>btn.dataset.team = '';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>btn.disabled = true;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>btn.classList.add('text-gray-500');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function applyGradient(elementId, teamName) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const el = document.getElementById(elementId);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!el) return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const colors = teamColors[teamName] || ['#374151', '#1f2937']; // Default dark gray gradient</p>
+<p class="p1"><span class="Apple-converted-space">            </span>el.style.background = `linear-gradient(135deg, ${colors[0]} 0%, ${colors[1]} 100%)`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function generatePrediction() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const predictions = {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>east: eastChampionSelect.value,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>west: westChampionSelect.value,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>nba: selectedNbaChampion,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!predictions.east || !predictions.west || !predictions.nba) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>showMessage('Please select East, West, and NBA champions.', true);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>awardContainers.forEach(container =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const award = container.dataset.award;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const playerName = container.querySelector('input').value.trim();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const playerTeam = container.querySelector('select').value;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>predictions[award] = { name: playerName || 'N/A', team: playerTeam || null };</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Update card text and logos for champions</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('output-east').textContent = predictions.east;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('logo-east').src = getLogoUrl(predictions.east);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('output-west').textContent = predictions.west;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('logo-west').src = getLogoUrl(predictions.west);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('output-nba').textContent = predictions.nba;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('logo-nba').src = getLogoUrl(predictions.nba);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Update individual awards on card</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Object.keys(predictions).forEach(key =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (typeof predictions[key] === 'object' &amp;&amp; predictions[key] !== null) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>const outputEl = document.getElementById(`output-${key}`);</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>if (outputEl) {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>outputEl.textContent = predictions[key].name;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>const logoEl = document.getElementById(`logo-${key}`);</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>if (logoEl) {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>logoEl.src = getLogoUrl(predictions[key].team);</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>logoEl.style.display = predictions[key].team ? 'block' : 'none';</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>applyGradient(`card-${key}`, predictions[key].team);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Apply gradients for champions</p>
+<p class="p1"><span class="Apple-converted-space">            </span>applyGradient('card-east', predictions.east);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>applyGradient('card-west', predictions.west);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const nbaCard = document.getElementById('card-nba');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const nbaColors = teamColors[predictions.nba] || ['#374151', '#1f2937'];</p>
+<p class="p1"><span class="Apple-converted-space">            </span>nbaCard.style.background = `linear-gradient(135deg, ${nbaColors[0]} 0%, ${nbaColors[1]} 100%)`;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>predictionForm.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>predictionOutput.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function startOver() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>predictionForm.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>predictionOutput.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>predictionForm.reset();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>initialize();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function downloadImage() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>html2canvas(document.getElementById('prediction-output'), {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>scale: 3, useCORS: true, backgroundColor: '#111827'</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}).then(canvas =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const link = document.createElement('a');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link.download = 'nba-predictions-2026.png';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link.href = canvas.toDataURL('image/png');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>link.click();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function initialize() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const allTeams = Object.keys(teamLogos).sort();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>populateSelect(eastChampionSelect, Object.values(teams.Eastern).flat().sort(), 'Select East Champ');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>populateSelect(westChampionSelect, Object.values(teams.Western).flat().sort(), 'Select West Champ');</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>awardContainers.forEach(container =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const select = container.querySelector('select');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>populateSelect(select, allTeams, 'Select Team');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>updateChampionSelector();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- EVENT LISTENERS ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>generateBtn.addEventListener('click', generatePrediction);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>downloadBtn.addEventListener('click', downloadImage);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>startOverBtn.addEventListener('click', startOver);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>eastChampionSelect.addEventListener('change', updateChampionSelector);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>westChampionSelect.addEventListener('change', updateChampionSelector);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>champBtn1.addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (champBtn1.disabled) return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>selectedNbaChampion = champBtn1.dataset.team;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>champBtn1.classList.add('active');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>champBtn2.classList.remove('active');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>champBtn2.addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">             </span>if (champBtn2.disabled) return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>selectedNbaChampion = champBtn2.dataset.team;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>champBtn2.classList.add('active');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>champBtn1.classList.remove('active');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- INITIALIZATION ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.onload = initialize;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
